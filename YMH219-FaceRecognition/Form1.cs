@@ -266,10 +266,12 @@ namespace YMH219_FaceRecognition
             // Önce yeni kopyayı oluştur, sonra eski referansı temizle
             Mat newCleanFrame = sourceFrame.Clone();
 
+            using Mat displayMat = newCleanFrame.Clone();
+
             _currentCleanFrame?.Dispose();
             _currentCleanFrame = newCleanFrame;
 
-            using Mat displayMat = sourceFrame.Clone();
+            
 
             
 
